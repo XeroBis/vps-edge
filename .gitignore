@@ -1,0 +1,6 @@
+# Real certs are provisioned directly on the VPS (certbot output copied here) —
+# never commit private keys/certs, only the directory structure.
+ssl/*/*.pem
+
+# DB dumps produced on the VPS by backups/backup.sh — never commit actual data.
+backups/*.sql.gz
